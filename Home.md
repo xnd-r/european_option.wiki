@@ -4,5 +4,5 @@ Welcome to the european_option wiki!
 * [Black-Scholes model](https://en.wikipedia.org/wiki/Black–Scholes_model)
 * [Performance optimization of Black-Scholes pricing](https://yadi.sk/i/wFte3nGD3T9Ty2)
 * [MKL manual](http://old.parallel.ru/ftp/libs/mkl/mklman52.pdf)
-* [icc manual] (http://www.dartmouth.edu/~rc/HPC/man/icc.html)
-* [icc Intel Delta course lection] (https://yadi.sk/i/XyiSg9iR3T9TvX)
+* [icc manual](http://www.dartmouth.edu/~rc/HPC/man/icc.html)
+* [icc Intel Delta course lection](https://yadi.sk/i/XyiSg9iR3T9TvX)
